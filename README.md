@@ -14,9 +14,13 @@ Thus, the app's notification is intended to be the primary interface:
 No screen unlock is required.  
 No account and no setup: open it once, allow notifications, and start recording.  
 
+**To see it in use, tap or click the picture for a 4½-minute video tour with narration below.**
+
+<br clear="right">
+
 <p>
+  <a href="https://github.com/user-attachments/assets/a36beb3e-883b-4c87-a379-68e7e01254ad"><img src="images/tour-video.png" width="24%" alt="Video: a tour of Mo Stór (4 minutes 26 seconds)"></a>
   <img src="images/screenshots/1.png" width="24%" alt="The notification during a feed, with Switch side, Pause and Stop">
-  <img src="images/screenshots/2.png" width="24%" alt="The quick sheet: a tap for each kind of record">
   <img src="images/screenshots/3.png" width="24%" alt="The quick sheet during a feed, with fixes for a forgotten stop">
   <img src="images/screenshots/6.png" width="24%" alt="Patterns: one row per day across 24 hours">
 </p>
@@ -64,7 +68,7 @@ apkanalyzer manifest permissions mo-stor-0.7.0.apk
 
 ## Install
 
-<a href="https://github.com/user-attachments/assets/0d4e10e9-c75a-4792-b475-3b28a2bf5661">
+<a href="https://github.com/user-attachments/assets/2aceb803-cf43-4821-91e3-69545b987639">
 <img src="images/install-video.png" align="right" width="220" alt="Video: installing Mo Stór from GitHub (76 seconds)"></a>
 
 Mo Stór needs **Android 12** or later.  
@@ -156,3 +160,7 @@ See [LICENSE](LICENSE).
 
 Libraries: Kotlin, kotlinx.coroutines, AndroidX and Jetpack Compose, and Material Icons, all
 under the Apache License 2.0.
+
+The tour video's narration voice is based on a speaker from the Crowdsourced high-quality UK
+and Ireland English Dialect speech data set (Demirsahin et al., Google, 2020;
+[openslr.org/83](https://openslr.org/83)), CC BY-SA 4.0.
